@@ -1,0 +1,16 @@
+# Task 3 Adding few commits to this file 
+
+
+This file is create for the setting which are required by the project.
+
+It is not actual file but for practice i have create and do my hands on for git and github using this task..
+
+Added great feature for the project.
+
+It gives good suggestion.
+
+# Day 25 (Task 2)
+
+Im overwriting this file because i want to hands on revert git command and practice it.
+
+ 
